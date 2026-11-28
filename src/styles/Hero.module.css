@@ -33,7 +33,7 @@
   .visual { margin-top: 25px; }
   .mainImage { height: 295px; }
   .sideImage { height: 205px; }
-  .infoCard { width: min(340px, 53%); }
+  .infoCard { width: min(280px, 40%); padding: 17px 18px 15px; }
 }
 @media (max-width: 600px) {
   .hero { margin: 15px 12px 0; padding: 46px 19px 27px; border-radius: 20px; }

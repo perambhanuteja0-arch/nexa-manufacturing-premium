@@ -6,6 +6,10 @@
 .number { color: #1E766E; font-size: 10px; font-weight: 800; letter-spacing: 1.3px; }
 .step h3 { margin: 17px 0 8px; color: #17383d; font-size: 19px; }
 .step p { margin: 0; color: #647779; font-size: 12px; line-height: 1.55; }
+@media (min-width: 761px) and (max-width: 900px) {
+  .section { grid-template-columns: 1fr; gap: 24px; }
+  .intro h2 { max-width: 560px; }
+}
 @media (max-width: 760px) {
   .section { margin: 58px 18px 0; padding: 27px 20px; border-radius: 21px; display: block; }
   .intro h2 { font-size: 26px; }
