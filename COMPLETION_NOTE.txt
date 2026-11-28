@@ -1,0 +1,20 @@
+NEXA MANUFACTURING — COMPLETION NOTE
+
+GitHub repository: ADD YOUR PUBLIC REPOSITORY URL
+Live HTTPS deployment: ADD YOUR DEPLOYED URL
+
+Implementation
+- Responsive React/Vite single-page landing page.
+- Header, hero, capabilities, approach, registration form and footer components.
+- Controlled registration form with name, email, optional organization, focus area and consent validation.
+- POST /api/register integration with the supplied validation/acknowledgement fixture.
+- Modular CSS, responsive logo and manufacturing illustration assets.
+
+Validation
+- API test command: npm run test:api (run locally and record result here)
+- Production build: npm run build (run locally and record result here)
+- Browser/viewport checks: record actual results for Chrome/Firefox/Safari and 320/390/768/1200/1440px.
+- Lighthouse performance: record measured deployed-page score here.
+
+Known limitation
+The supplied registration endpoint validates and acknowledges an enquiry only. It does not persist personal data or send notifications. Production lead storage is not included.
